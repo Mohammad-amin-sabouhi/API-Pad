@@ -1,0 +1,78 @@
+<div id="unlockOverlay" class="unlock-overlay" hidden>
+  <div class="unlock-card glass">
+    <div class="unlock-logo" id="unlockLogo"></div>
+    <h2 id="unlockTitle"></h2>
+    <p class="unlock-sub" id="unlockSub"></p>
+    <form id="unlockForm" class="unlock-form">
+      <input type="password" id="unlockPass" class="input mono" autocomplete="current-password" dir="ltr" />
+      <div class="unlock-error" id="unlockError" hidden></div>
+      <button class="btn primary block" id="unlockBtn" type="submit"></button>
+    </form>
+  </div>
+</div>
+
+<div class="app" id="appRoot">
+  <aside class="sidebar glass">
+    <div class="brand">
+      <span class="brand-logo" id="brandLogo"></span>
+      <span class="brand-text">
+        <span class="brand-name">API&nbsp;Pad</span>
+        <span class="brand-ver" id="brandVer"></span>
+      </span>
+    </div>
+    <nav class="nav" id="nav">
+      <button class="nav-item" data-view="dashboard">
+        <span class="nav-ic" data-icon="dashboard"></span><span class="nav-label" data-t="nav.dashboard"></span>
+        <kbd class="nav-kbd">1</kbd>
+      </button>
+      <button class="nav-item" data-view="keys">
+        <span class="nav-ic" data-icon="keys"></span><span class="nav-label" data-t="nav.keys"></span>
+        <kbd class="nav-kbd">2</kbd>
+      </button>
+      <button class="nav-item" data-view="notifs" id="navNotifs">
+        <span class="nav-ic" data-icon="bell"></span><span class="nav-label" data-t="nav.notifs"></span>
+        <span class="nav-badge" id="navNotifBadge" hidden></span>
+        <kbd class="nav-kbd">3</kbd>
+      </button>
+      <button class="nav-item" data-view="settings">
+        <span class="nav-ic" data-icon="settings"></span><span class="nav-label" data-t="nav.settings"></span>
+        <kbd class="nav-kbd">4</kbd>
+      </button>
+    </nav>
+    <div class="side-stats glass-soft" id="sideStats"></div>
+    <div class="side-foot">
+      <button class="icon-btn" id="btnTheme" data-tip-key="tips.theme"></button>
+      <button class="icon-btn" id="btnLang" data-tip-key="tips.lang"></button>
+      <button class="icon-btn" id="btnLock" data-tip-key="tips.lock" hidden></button>
+    </div>
+  </aside>
+
+  <header class="topbar glass">
+    <button class="icon-btn tb-side" id="btnSidebar" data-tip-key="sidebar.collapse"></button>
+    <div class="searchbox">
+      <span class="search-ic" data-icon="search"></span>
+      <input type="text" id="searchInput" data-t-ph="search.placeholder" autocomplete="off" spellcheck="false" />
+      <kbd class="search-kbd">Ctrl K</kbd>
+    </div>
+    <div class="top-actions">
+      <button class="icon-btn tb-bell" id="btnBell" data-tip-key="nav.notifs">
+        <span class="bell-badge" id="bellBadge" hidden></span>
+      </button>
+      <button class="icon-btn" id="btnPalette" data-tip-key="topbar.palette"></button>
+      <button class="btn primary" id="btnAdd"><span data-icon="plus"></span><span data-t="topbar.add"></span></button>
+    </div>
+  </header>
+
+  <main class="main" id="main"></main>
+
+  <footer class="statusbar">
+    <span class="st-item" id="stMode"></span>
+    <span class="st-item st-grow"></span>
+    <span class="st-item" id="stCounts"></span>
+    <span class="st-item" id="stSave"></span>
+  </footer>
+</div>
+
+<div id="modalRoot"></div>
+<div id="paletteRoot"></div>
+<div id="toastRoot" class="toasts"></div>
